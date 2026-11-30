@@ -1,11 +1,5 @@
 export function arrayMadness(a: number[], b: number[]): boolean {
-  let aTotal: number = 0;
-  let bTotal: number = 0;
-  for (let i = 0; i < a.length; i++) {
-    aTotal += a[i] ** 2;
-  }
-  for (let i = 0; i < b.length; i++) {
-    bTotal += b[i] ** 3;
-  }
+  let aTotal: number = a.reduce((sum, num) => sum+num**2, 0)
+  let bTotal: number = b.reduce((sum, num) => sum+num**3, 0);
   return aTotal > bTotal;
 }
