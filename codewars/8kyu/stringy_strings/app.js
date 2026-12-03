@@ -10,3 +10,13 @@ function stringy(size) {
   }
   return res;
 }
+
+// alternate solution
+function stringy(size) {
+  if(size === 0) return '';
+  let res = '';
+  for(let i=0; i<size; i++){
+    res += i%2 == 0 ? '1' : '0' 
+  }
+  return res;
+}
