@@ -10,3 +10,13 @@ export const stringy = (n: number): string => {
   }
   return res;
 };
+
+// alternate solution
+export const stringyAlt = (n: number): string => {
+  if(n === 0) return '';
+  let res = '';
+  for(let i=0; i<n; i++){
+    res += i%2 == 0 ? '1' : '0' 
+  }
+  return res;
+}
