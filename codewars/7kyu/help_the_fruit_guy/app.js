@@ -1,13 +1,13 @@
-function removeRotten(bagOfFruits){
-  if(Array.isArray(bagOfFruits) && bagOfFruits.length > 0){
+function removeRotten(bagOfFruits) {
+  if (Array.isArray(bagOfFruits) && bagOfFruits.length > 0) {
     let arr = bagOfFruits;
-    for(let i = 0; i<arr.length; i++){
-      if(arr[i].includes('rotten')){
-        arr[i] = arr[i].toLowerCase().replace('rotten', '');
+    for (let i = 0; i < arr.length; i++) {
+      if (arr[i].includes("rotten")) {
+        arr[i] = arr[i].toLowerCase().replace("rotten", "");
       }
     }
-    return arr;  
+    return arr;
   } else {
-    return []
+    return [];
   }
 }
