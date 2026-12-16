@@ -1,13 +1,5 @@
-export function removeRotten(bagOfFruits: string[] | null) {
-  if (Array.isArray(bagOfFruits) && bagOfFruits.length > 0) {
-    let arr = bagOfFruits;
-    for (let i = 0; i < arr.length; i++) {
-      if (arr[i].includes("rotten")) {
-        arr[i] = arr[i].toLowerCase().replace("rotten", "");
-      }
-    }
-    return arr;
-  } else {
-    return [];
-  }
+export function removeRotten(bagOfFruits: string[] | null){
+  if(!bagOfFruits) return []
+  
+  return bagOfFruits.map((x) => x.replace('rotten', '').toLowerCase())
 }
