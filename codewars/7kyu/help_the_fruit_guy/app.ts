@@ -4,6 +4,8 @@ export function removeRotten(bagOfFruits: string[] | null) {
 }
 
 // alternate solution
-export function removeRottenAlt(bagOfFruits: string[] | null){
-  return bagOfFruits ? bagOfFruits.map((x) => x.replace('rotten', '').toLowerCase()) : []
+export function removeRottenAlt(bagOfFruits: string[] | null) {
+  return bagOfFruits
+    ? bagOfFruits.map((x) => x.replace("rotten", "").toLowerCase())
+    : [];
 }
