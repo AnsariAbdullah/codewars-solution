@@ -1,3 +1,3 @@
 export const greet = (name: string): string => {
-	return `Hello ${name.charAt(0).toUpperCase() + name.slice(1).toLowerCase()}!`
+  return `Hello ${name.charAt(0).toUpperCase() + name.slice(1).toLowerCase()}!`;
 };
